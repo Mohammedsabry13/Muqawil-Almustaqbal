@@ -1,3 +1,6 @@
+⚠️ This template was originally created by Mohammed Sabry
+credit is required: github.com/Mohammedsabry13
+
 # مقاول المستقبل — Future Contractor Platform
 
 موقع شركة عربي بالكامل بتوجيه RTL لمنصة **مقاول المستقبل**، وهي منصة متخصصة في خدمات المقاولات والإنشاء، مع واجهة احترافية تشمل عرض الشركاء والأخبار وشهادات العملاء.
